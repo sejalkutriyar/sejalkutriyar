@@ -21,8 +21,10 @@ I’m pursuing a B.Tech at **Medhavi Skills University**.
 
 ## Selected projects
 
-- **[Finance Dashboard API](https://github.com/sejalkutriyar/Finance-Backend-Dashboard)** — A REST API that controls who can view and edit financial records based on their role.
-- **[EduTrack](https://github.com/sejalkutriyar/Student-Track-Record)** — A platform for tracking student progress, grading assignments automatically, and hosting parent–teacher video calls.
-- **[NewsDeck](https://github.com/sejalkutriyar/NewsDeck-Reader-Pro)** — A mobile news reader built with React Native and Expo that lets readers browse headlines by topic.
+| Project | What I built |
+| --- | --- |
+| [Finance Dashboard API](https://github.com/sejalkutriyar/Finance-Backend-Dashboard) | A REST API with role-based access to financial records. **JavaScript, JWT** |
+| [EduTrack](https://github.com/sejalkutriyar/Student-Track-Record) | A student progress tracker with automatic grading and parent–teacher video calls. **JavaScript, WebRTC** |
+| [NewsDeck](https://github.com/sejalkutriyar/NewsDeck-Reader-Pro) | A mobile news reader that groups headlines by topic. **TypeScript, React Native, Expo** |
 
 **Languages and tools** · Java · TypeScript · Python · React · Node.js · Express · MongoDB

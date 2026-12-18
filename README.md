@@ -1,8 +1,23 @@
-# Sejal Kumari
+<h1 align="center">Sejal Kumari</h1>
 
-I build web and mobile apps, with a focus on backend engineering. I’m especially interested in how APIs handle authentication, permissions, and real-time updates.
+<p align="center">
+  <strong>Full-stack developer</strong><br>
+  Computer Science &amp; Engineering · AI &amp; ML
+</p>
 
-I’m pursuing a B.Tech in Computer Science and Engineering at **Medhavi Skills University**, specializing in AI and machine learning.
+<p align="center">I build web and mobile apps and the APIs behind them.</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sejalkutriyar/">LinkedIn</a> ·
+  <a href="https://leetcode.com/u/sejal_kutriyar/">LeetCode</a> ·
+  <a href="mailto:seju020322@gmail.com">Email</a>
+</p>
+
+## About
+
+I’m especially interested in backend engineering. My recent projects include a finance API with role-based permissions and a student platform with live video calls.
+
+I’m pursuing a B.Tech at **Medhavi Skills University**.
 
 ## Selected projects
 
@@ -11,5 +26,3 @@ I’m pursuing a B.Tech in Computer Science and Engineering at **Medhavi Skills 
 - **[NewsDeck](https://github.com/sejalkutriyar/NewsDeck-Reader-Pro)** — A mobile news reader built with React Native and Expo that lets readers browse headlines by topic.
 
 **Languages and tools** · Java · TypeScript · Python · React · Node.js · Express · MongoDB
-
-[LinkedIn](https://www.linkedin.com/in/sejalkutriyar/) · [LeetCode](https://leetcode.com/u/sejal_kutriyar/) · [Email](mailto:seju020322@gmail.com)
